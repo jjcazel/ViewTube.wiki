@@ -21,7 +21,7 @@
 
 ### /sign up
 * `sign up button is rendered with login form`
-* `this must be an exact or switch route`
+* `must be an exact path`
 
 ### /upload
 * `this will allow a user to upload a video`
