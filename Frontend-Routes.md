@@ -12,7 +12,7 @@
 * `Left sidebar`
   * can be toggled and rendered by user
 
-* `Main view`
+* `Splash Page(index)`
   * a table view of trending videos
 
 ### /signin
