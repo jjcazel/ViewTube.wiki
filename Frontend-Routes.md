@@ -5,7 +5,7 @@
   * has nav components
     * search bar
     * login button (or profile pic)
-    * home button
+    * home button(logo)
     * create a video (upload button)
   * always rendered at the top of page
 
@@ -15,12 +15,19 @@
 * `Main view`
   * a table view of trending videos
 
+### /signin
+* `sign in with email or click the demo login option`
+* `must be an exact path`
+* `cannot access this page when logged in`
+
 ### /login
-* `login form`
+* `login password form`
+* `can only get here after entering a valid email address`
 * `must be an exact path`
 
-### /sign up
-* `sign up button is rendered with login form`
+### /signup
+* `create account form is rendered with a signin instead option`
+* `there is a demo login option here too`
 * `must be an exact path`
 
 ### /upload
@@ -29,23 +36,21 @@
 
 ### /videos/:id
 * `show streaming component replaces the main view`
-* `right sidebar display related videos`
+* `right sidebar displays the indexed videos from index component`
 * `video details are displayed below the streaming video`
 
 ### /user/:id page?
 
 Components:
 Navbar
-* 
-* 
-* 
+* signin button or profile pic(image_url, if logged_in?) with a dropdown to logout
+* search bar (bonus)
+* logo button to video index page on left
 Sidebar
 * 
 * 
 * 
 main view
+* video index page
 * 
-* 
-* 
-login page 
-* 
+
