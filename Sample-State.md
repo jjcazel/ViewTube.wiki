@@ -60,17 +60,18 @@
       last_name: "Smish"
    },
  },
-}
 
  views: {
      1: {
       id: 1,
       video_id: 29,
       user_id: 58
+   },
+ },
 
  errors: {
     session: [Incorrect Username or Password]
-  }
+  },
 }
 
 
