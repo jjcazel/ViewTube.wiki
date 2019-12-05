@@ -18,26 +18,31 @@
   },
 },
 
- videos: { 
+ video: { 
    29: {
-       id: 29,
-       title: "Dah, dah ,dah!!",
-       description: " Dramatic Chipmunk (viral)",
-       creatorId: 58,
-       created_at: "Nov  6, 2019",
-       videoUrl: "/rails/active_storage/blobs/dramatic_chipmunk360p.mp4",
-       views: 3
+      id: 29,
+      title: "Dah, dah ,dah!!",
+      likes: 129,
+      dislikes: 13,
+      description: " Dramatic Chipmunk (viral)",
+      creatorId: 58,
+      created_at: "Nov  6, 2019",
+      videoUrl: "/rails/active_storage/blobs/dramatic_chipmunk360p.mp4",
+      commentsCount: 3,
+      commentsId: [3, 8, 19],
+      views: 3
 },
    67: { 
       id: 67,
       title: "Hessy is back in town!",
+      likes: 78,
+      dislikes: 3,
       description: "You will never believe what happened!",
       creatorId: 28,
       created_at: "Nov 8, 2019",
-      _likes: 78,_(to be added)
-      _dislikes: 3,_(to be added)
       videoURL: "?",
-      _commentsId: [56, 78, 91, 25, 68],_(to be added)
+      commentsCount: 5,
+      commentsId: [56, 78, 91, 25, 68],
       views: 6
    },
  },
