@@ -42,7 +42,7 @@
    },
  },
 
- comments: {
+  comments: {
      44: {
       id: 44,
       body: "Who came here after seeing this on reddit?",
@@ -50,7 +50,7 @@
       videoId: 88,
       first_name: "casey",
       last_name: "jones"
- },
+  },
      48: {
       id: 48,
       body: "This is the craziest pumpkin contest ever!",
@@ -62,13 +62,13 @@
  },
 }
 
-views: {
+ views: {
      1: {
       id: 1,
       video_id: 29,
       user_id: 58
 
-errors: {
+ errors: {
     session: [Incorrect Username or Password]
   }
 }
