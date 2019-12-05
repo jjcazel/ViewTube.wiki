@@ -4,76 +4,72 @@
   users: {
    1: { 
        id: 1,
-       username: "BigJ",
        firstName: "Jarrod",
        lastName: "Hazel",
-       imageUrl: "http://imagehostingsite.com",
-       uploadedVideos: [16, 2],
-       likedVideos: [3, 8, 22],
+       email: "Jayrod@gmail.com",
+       _uploadedVideos: [16, 2],_(to be added)
+       _likedVideos: [3, 8, 22],_(to be added)
    },
    29: { 
        id: 29,
-       username: "TheCreator",
        firstName: "Casey",
        lastName: "Dobrick",
-       imageUrl: "http://imagehostingsite.com",
-       uploadedVideos: [3, 12, 45, 56, 67],
-       likedVideos: [16, 34, 42],
+       email: "casey@gmail.com",
   },
 },
 
  videos: { 
-   25: { 
-      id: 25,
-      creatorId: 62,
-      title: "She kissed my girlfriend!",
-      description: "Things got heated...",
-      likes: 432786,
-      dislikes: 1,
-      videoURL: "?",
-      commentsId: [33, 55, 9],
-      created?: "2 Days"
-   },
+   29: {
+       id: 29,
+       title: "Dah, dah ,dah!!",
+       description: " Dramatic Chipmunk (viral)",
+       creatorId: 58,
+       created_at: "Nov  6, 2019",
+       videoUrl: "/rails/active_storage/blobs/dramatic_chipmunk360p.mp4",
+       views: 3
+},
    67: { 
       id: 67,
-      creatorId: 28,
       title: "Hessy is back in town!",
       description: "You will never believe what happened!",
-      likes: 1289078,
-      dislikes: 423,
+      creatorId: 28,
+      created_at: "Nov 8, 2019",
+      _likes: 78,_(to be added)
+      _dislikes: 3,_(to be added)
       videoURL: "?",
-      commentsId: [56, 78, 91, 25, 68],
-      created?: "5 Days"
+      _commentsId: [56, 78, 91, 25, 68],_(to be added)
+      views: 6
    },
  },
 
  comments: {
      44: {
       id: 44,
+      body: "Who came here after seeing this on reddit?",
       userId: 32, 
       videoId: 88,
-      parentCommentId: 21,
-      body: "Who came here after seeing this on reddit?",
-      childComments: [],
-    },
-    48: {
+      first_name: "casey",
+      last_name: "jones"
+ },
+     48: {
       id: 48,
+      body: "This is the craziest pumpkin contest ever!",
       userId: 8, 
       videoId: 675,
-      parentCommentId: 89,
-      body: "This is the craziest pumpkin contest ever!",
-      childComments: [],
+      first_name: "Will",
+      last_name: "Smish"
    },
  },
 }
 
-UI: {
-
-  ???
- },
+views: {
+     1: {
+      id: 1,
+      video_id: 29,
+      user_id: 58
 
 errors: {
- session: [Incorrect Username or Password]
+    session: [Incorrect Username or Password]
   }
 }
 
